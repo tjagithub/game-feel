@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: balloon-mech
+expected_outcome: |
+  Steps, jumps, landings and crushed cars all show the mass of the mech, with movement unchanged.
+context:
+  scaffold_script: place-files.sh

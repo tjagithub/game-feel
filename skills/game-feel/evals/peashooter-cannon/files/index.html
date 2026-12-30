@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Tank</title>
+<style>body{background:#222;color:#ccc;font:16px system-ui;margin:16px}canvas{width:960px;image-rendering:pixelated;display:block}</style>
+<canvas id="c" width="320" height="180"></canvas><p>Arrows drive, Z fires.</p>
+<script src="game.js"></script>
+<script>
+const g = createGame(), ctx = document.getElementById('c').getContext('2d'), keys = {};
+onkeydown = e => { if (/^Arrow| /.test(e.key)) e.preventDefault(); keys[e.key.toLowerCase()] = true; };
+onkeyup = e => { keys[e.key.toLowerCase()] = false; };
+let last = performance.now(), acc = 0;
+function frame(now) {
+  acc = Math.min(acc + now - last, 100); last = now;
+  while (acc >= 1000 / 60) {
+    acc -= 1000 / 60;
+    step(g, { left: !!keys.arrowleft, right: !!keys.arrowright, up: !!keys.arrowup, down: !!keys.arrowdown, a: !!keys.z });
+  }
+  draw(g, ctx); requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: weak-attacks
+expected_outcome: |
+  Hits stop and shake correctly, the press responds at once, heavy feels heavier than light, and timing values are in one place.
+context:
+  scaffold_script: place-files.sh

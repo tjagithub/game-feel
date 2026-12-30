@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>floaty-jump</title>
+<canvas id="c" width="320" height="180" style="width:960px;image-rendering:pixelated;background:#222"></canvas>
+<script src="game.js"></script>
+<script>
+const g = createGame(), ctx = document.getElementById('c').getContext('2d'), keys = {};
+onkeydown = e => { keys[e.key] = true; }; onkeyup = e => { keys[e.key] = false; };
+function frame() {
+  step(g, { left: !!keys.ArrowLeft, right: !!keys.ArrowRight, up: !!keys.ArrowUp, down: !!keys.ArrowDown, a: !!keys.z, b: !!keys.x });
+  draw(g, ctx); requestAnimationFrame(frame);
+}
+frame();
+</script>

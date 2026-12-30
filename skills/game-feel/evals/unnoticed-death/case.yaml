@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: unnoticed-death
+expected_outcome: |
+  Death and the boss kill each freeze the game, show what happened and then resume cleanly.
+context:
+  scaffold_script: place-files.sh

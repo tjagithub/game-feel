@@ -1,0 +1,19 @@
+{
+  "name": "game-feel",
+  "version": "0.1.0",
+  "description": "Gives actions in your game weight: attacks, hits, explosions, landings and big deaths",
+  "author": {
+    "name": "TJ Appleby",
+    "url": "https://github.com/tjagithub"
+  },
+  "homepage": "https://github.com/tjagithub/game-feel#readme",
+  "repository": "https://github.com/tjagithub/game-feel",
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "game-feel",
+    "hit-stop",
+    "juice",
+    "skill"
+  ]
+}
