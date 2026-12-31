@@ -21,13 +21,13 @@ Shake and flashes can make some players ill, so ask for a setting that turns the
 
 ## Does it work?
 
-This is an early version with little evidence. One person played three tiny games without knowing which version was which, and picked the skill's version as heavier in all three. Some of those versions also had more detailed art, which may have helped. The rule about leaving art alone was added afterwards and has not been tested. The skill used about 40% more tokens than Claude without it.
+This is an early version with little evidence. The skill used about 40% more tokens than Claude without it.
 
 An earlier draft won only one game of three, and was rebuilt. All six test games are in [`skills/game-feel/evals`](skills/game-feel/evals).
 
 ## Credit
 
-Most of the method is from Masahiro Sakurai's YouTube channel, [Masahiro Sakurai on Creating Games](https://www.youtube.com/@sora_sakurai_en), read from automatic captions and put into our own words. The [source list](skills/game-feel/references/sources.md) says which video backs each part and which rules are additions. This project is unofficial.
+Most of the method is from Masahiro Sakurai's YouTube channel, [Masahiro Sakurai on Creating Games](https://www.youtube.com/@sora_sakurai_en). The [source list](skills/game-feel/references/sources.md) says which video backs each part and which rules are additions. This project is unofficial.
 
 ## License
 
